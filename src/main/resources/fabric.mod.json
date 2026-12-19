@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "cleantooltip",
+  "version": "${version}",
+  "name": "CleanTooltip",
+  "description": "Hides selected vanilla item tooltip stat and technical rows while keeping other lore such as server prices.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.s1zgen.cleantooltip.CleanTooltipClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
